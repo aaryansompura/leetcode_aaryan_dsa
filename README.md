@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0283-move-zeroes) |
+| [3903-smallest-stable-index-i](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/3903-smallest-stable-index-i) |
 ## Backtracking
 |  |
 | ------- |
@@ -66,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0169-majority-element) |
+## Prefix Sum
+|  |
+| ------- |
+| [3903-smallest-stable-index-i](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/3903-smallest-stable-index-i) |
 <!---LeetCode Topics End-->
