@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0283-move-zeroes) |
 ## String
 |  |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/0283-move-zeroes) |
 | [3903-smallest-stable-index-i](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/aaryansompura/leetcode_aaryan_dsa/tree/master/3904-smallest-stable-index-ii) |
